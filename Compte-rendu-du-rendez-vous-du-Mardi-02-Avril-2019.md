@@ -11,7 +11,7 @@ Suite à notre entretien du 02/04/2019 voici les points qui ont été abordés :
     
 Notre prochain rendez-vous est fixé lundi 8 avril à 16h dans nos locaux. Nous vous proposerons à cette occasion, une architecture du site ainsi que quelques propositions graphiques autour desquelles nous nous mettrons d'accord.
 
-N'hésitez pas à nous faire part de vos remarques sur ce ompte-rendu.
+N'hésitez pas à nous faire part de vos remarques sur ce compte-rendu.
 
 Bien cordialement,
 
