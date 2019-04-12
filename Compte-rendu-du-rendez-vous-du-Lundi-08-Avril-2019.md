@@ -8,8 +8,8 @@ Suite à notre entretien du 08/04/2019, nous avons abordé les points suivants :
     - Le format planning doit être revu et plus adapté aux besoins, et le titre doit être changé en "Nos Stages"
     - Toutes les cartes de tarifs doivent être présentes.
     
-    N'hésitez pas à nous faire part de vos remarques
-    
+
+N'hésitez pas à nous faire part de vos remarques
     
 Bien cordialement,
 
